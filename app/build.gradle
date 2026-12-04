@@ -20,7 +20,7 @@ android {
     }
 
     defaultConfig {
-        applicationId 'br.com.jotdown'
+                applicationId 'br.com.jotdown.personal'
         minSdk 26
         targetSdk 36
         versionCode 47
